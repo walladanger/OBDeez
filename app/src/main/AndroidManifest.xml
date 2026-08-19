@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30" />
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" android:maxSdkVersion="30" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.BLUETOOTH_SCAN" android:usesPermissionFlags="neverForLocation" />
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-feature android:name="android.hardware.usb.host" android:required="false" />
+
+    <application
+        android:name=".DiagnosticApplication"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ICarDiagnostic">
+        <activity
+            android:name=".ui.SettingsActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.ElmErrorsActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.DiagnosticToolsActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.EcuScanActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.WebGaugeActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.ObdActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.VehicleDashboardActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.CustomDashboardActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.LiveGraphActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.SplashActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED" />
+            </intent-filter>
+            <meta-data
+                android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED"
+                android:resource="@xml/usb_device_filter" />
+        </activity>
+        <activity
+            android:name=".ui.LoginActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.VagDataPackActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.ShopProfileActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.RecordViewerActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.RecordsActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.DiagnosticSimulatorActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.ServiceDetailActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.ServiceCatalogActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.VehicleSelectionActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.ConnectionActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+    </application>
+</manifest>

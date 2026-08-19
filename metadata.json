@@ -1,0 +1,8 @@
+{
+  "name": "Open Vehicle Diagnostic",
+  "description": "Android diagnostic workspace for OBD-II and Volkswagen Group (VAG) vehicles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
